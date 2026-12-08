@@ -1,0 +1,20 @@
+# Allow-list: only the entry point and ciphertext are ever committed.
+# Anything not named here stays on this machine, so new plaintext can't be
+# committed by accident.
+/*
+!/.gitignore
+!/README.md
+!/run.sh
+!/.age-recipient
+!/key.age
+!/app.age
+!/media.json.age
+!/media-age/
+!/chat-age/
+!/config-age/
+!/gen-age/
+
+# Inside the ciphertext folders, .age files only.
+/*-age/**
+!/*-age/**/
+!/*-age/**/*.age
